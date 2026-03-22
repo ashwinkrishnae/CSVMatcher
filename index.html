@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSV Pattern Matcher</title>
+
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #ece9e6, #ffffff);
+  margin: 0;
+  padding: 40px 0;
+}
+
+.container {
+  max-width: 600px;
+  padding: 30px;
+  margin: auto;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  border: 3px solid transparent;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+.container:focus-within {
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.3);
+}
+
+input[type="file"] {
+  padding: 8px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  width: 80%;
+}
+
+button {
+  width: 140px;
+  padding: 12px;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #764ba2, #667eea);
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(118, 75, 162, 0.4);
+}
+
+.note {
+  margin: 20px auto;
+  max-width: 600px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  color: #fff;
+  padding: 15px 25px;
+  text-align: center;
+  border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>CSV Matcher</h2>'
+
+  <!-- IMPORTANT: enctype is required -->
+<form action="upload.php" method="POST" enctype="multipart/form-data">
+    <input type="file" name="csvf" accept=".csv" required>
+    <button type="submit">Upload</button>
+</form>
+</div>
+
+<div class="note">
+  Upload only CSV files (Max size: 5MB)
+</div>
+
+</body>
+</html>
